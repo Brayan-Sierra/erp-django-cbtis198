@@ -11,7 +11,8 @@
 Sistema ERP académico desarrollado durante 24 semanas en el
 **Técnico en Programación (SEP 3061300006-23)** de UTEC Celaya.
 
-**URL Pública:** https://erp-django-utec.onrender.com
+**URL Pública:** https://erp-cbtis198.onrender.com
+
 
 ---
 
